@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MessageBoxWithCheckBox/MessageBoxWithCheckBox.vcxproj" Id="93a7f4fd-b99d-4269-84d1-690de60bf774" />
+</Solution>
